@@ -20,7 +20,7 @@ How this fits together: [How It Works](#how-it-works).
 
 <!-- PACKAGES -->
 
-There are currently _**9**_ GitHub Actions in this organization.
+There are currently _**10**_ GitHub Actions in this organization.
 
 - ### **Apply Repository Settings (GitHub Action)**
 
@@ -50,14 +50,28 @@ There are currently _**9**_ GitHub Actions in this organization.
   [CHANGELOG.md](https://github.com/simbo-actions/changelog-section/blob/main/CHANGELOG.md)  • 
   [Releases](https://github.com/simbo-actions/changelog-section/releases)
 
+- ### **Changesets Required (GitHub Action)**
+
+  > A GitHub Action to check whether a change needs a changeset and has one,
+  > with the rules of Changesets.
+
+  ⚙️ **`simbo-actions/changesets-required@<SHA> # v1.0.0`**
+
+  Latest Version: `1.0.0`
+
+  [Repository](https://github.com/simbo-actions/changesets-required)  • 
+  [README.md](https://github.com/simbo-actions/changesets-required/blob/main/README.md)  • 
+  [CHANGELOG.md](https://github.com/simbo-actions/changesets-required/blob/main/CHANGELOG.md)  • 
+  [Releases](https://github.com/simbo-actions/changesets-required/releases)
+
 - ### **Changesets Status (GitHub Action)**
 
   > A GitHub Action to check whether changesets are present and valid, and what
   > they release, with the rules of Changesets.
 
-  ⚙️ **`simbo-actions/changesets-status@<SHA> # v1.0.0`**
+  ⚙️ **`simbo-actions/changesets-status@<SHA> # v1.0.1`**
 
-  Latest Version: `1.0.0`
+  Latest Version: `1.0.1`
 
   [Repository](https://github.com/simbo-actions/changesets-status)  • 
   [README.md](https://github.com/simbo-actions/changesets-status/blob/main/README.md)  • 
