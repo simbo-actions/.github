@@ -20,7 +20,7 @@ How this fits together: [How It Works](#how-it-works).
 
 <!-- PACKAGES -->
 
-There are currently _**10**_ GitHub Actions in this organization.
+There are currently _**11**_ GitHub Actions in this organization.
 
 - ### **Apply Repository Settings (GitHub Action)**
 
@@ -41,9 +41,9 @@ There are currently _**10**_ GitHub Actions in this organization.
   > A GitHub Action to read the release notes of one version from a Markdown
   > changelog, like Changesets or Keep a Changelog.
 
-  ⚙️ **`simbo-actions/changelog-section@<SHA> # v1.0.4`**
+  ⚙️ **`simbo-actions/changelog-section@<SHA> # v1.0.5`**
 
-  Latest Version: `1.0.4`
+  Latest Version: `1.0.5`
 
   [Repository](https://github.com/simbo-actions/changelog-section)  • 
   [README.md](https://github.com/simbo-actions/changelog-section/blob/main/README.md)  • 
@@ -161,6 +161,20 @@ There are currently _**10**_ GitHub Actions in this organization.
   [README.md](https://github.com/simbo-actions/staged-release/blob/main/README.md)  • 
   [CHANGELOG.md](https://github.com/simbo-actions/staged-release/blob/main/CHANGELOG.md)  • 
   [Releases](https://github.com/simbo-actions/staged-release/releases)
+
+- ### **Version Bumps (GitHub Action)**
+
+  > A GitHub Action to find the packages whose version changed against a Git ref
+  > and build their release tags by a tag template.
+
+  ⚙️ **`simbo-actions/version-bumps@<SHA> # v1.0.0`**
+
+  Latest Version: `1.0.0`
+
+  [Repository](https://github.com/simbo-actions/version-bumps)  • 
+  [README.md](https://github.com/simbo-actions/version-bumps/blob/main/README.md)  • 
+  [CHANGELOG.md](https://github.com/simbo-actions/version-bumps/blob/main/CHANGELOG.md)  • 
+  [Releases](https://github.com/simbo-actions/version-bumps/releases)
 
 <!-- /PACKAGES -->
 
